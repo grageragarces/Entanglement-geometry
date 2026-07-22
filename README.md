@@ -85,3 +85,6 @@ If you use this code or the results in the paper, please cite:
   year      = {2026}
 }
 ```
+## Warning
+
+The code was commented with AI for readability.
