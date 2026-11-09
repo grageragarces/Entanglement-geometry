@@ -6,6 +6,8 @@ and Lirandë Pira.
 
 The paper is included as [`main.pdf`](main.pdf).
 
+<a href="https://doi.org/10.5281/zenodo.24084056"><img src="https://zenodo.org/badge/1308718829.svg" alt="DOI"></a>
+
 ## Abstract
 
 Circuit cutting promises to scale quantum computations beyond current hardware, but
